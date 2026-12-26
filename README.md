@@ -19,20 +19,20 @@ My research focuses on exploring how data-driven technologies and analytical fra
 
 ## Research Publications
 
-### 1. Business Intelligence and Operational Efficiency
-Business Intelligence-Driven Operational Efficiency and Cost Optimization in U.S. SMEs: A Review of Opportunities and Challenges.
+### 1. BUSINESS INTELLIGENCE-DRIVEN OPERATIONAL EFFICIENCY AND COST OPTIMIZATION IN U.S. SMES: A REVIEW OF OPPORTUNITIES AND CHALLENGES
+[Read Publication](https://github.com/princetwum27/academic-research-publications/blob/main/7.PrinceGyane258021.pdf)
 
-### 2. Predictive Analytics and SME Performance
-Predictive Business Analytics for Enhancing SME Sales Performance and Customer Retention in the U.S. Market: An Empirical Review.
+### 2. From data to decisions: A narrative review of business intelligence and predictive analytics framework for enhancing SME competitiveness and economic resilience in the United States
+[Read Publication](https://github.com/princetwum27/academic-research-publications/blob/main/MSARR-2026-0118%20%281%29.pdf)
 
-### 3. Predictive Analytics in Transportation
-The Role of Predictive Analytics in Enhancing Route Efficiency and Cost Reduction in U.S. Freight Transportation.
+### 3. Predictive Business Analytics for Enhancing SME Sales Performance and Customer Retention in the U.S. Market: An Empirical Review
+[Read Publication](https://github.com/princetwum27/academic-research-publications/blob/main/SJEBM-229-2026-33-39%20%282%29.pdf)
 
-### 4. SME Financial Compliance
-Small Business Financial Compliance Analytics: Reducing Regulatory Burden While Maintaining Oversight Through Data-Driven Solutions.
+### 4. Small Business Financial Compliance Analytics: Reducing Regulatory Burden While Maintaining Oversight Through Data-Driven Solutions
+[Read Publication](https://github.com/princetwum27/academic-research-publications/blob/main/SmallBusinessFinancialComplianceAnalytics.ReducingRegulatoryBurdenWhileMaintainingOversightThroughData-DrivenSolutions.pdf)
 
-### 5. BI, Predictive Analytics and SME Competitiveness
-From Data to Decisions: A Narrative Review of Business Intelligence and Predictive Analytics Framework for Enhancing SME Competitiveness and Economic Resilience in the United States.
+### 5. The Role of Predictive Analytics in Enhancing Route Efficiency and Cost Reduction in U.S. Freight Transportation
+[Read Publication](https://github.com/princetwum27/academic-research-publications/blob/main/TheRoleofPredictiveAnalytics.pdf)
 
 ## Current Research Direction
 
