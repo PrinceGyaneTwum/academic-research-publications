@@ -41,3 +41,13 @@ My current research interests include exploring analytical solutions to address 
 ## Academic Profile
 
 This repository provides access to my academic research and publications and supports scholarly engagement and collaboration.
+
+## Academic Background and Professional Certifications
+
+### Academic Qualifications
+- Doctor of Business Administration (DBA) – Business Intelligence and Data Analytics(In Progress).
+- Master of Business Administration (MBA) – San Francisco Bay University.
+
+### Professional Certification
+- Lean Six Sigma Green Belt – The Council for Six Sigma Certification (CSSC).
+
